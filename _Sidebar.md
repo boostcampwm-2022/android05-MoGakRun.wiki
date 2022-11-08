@@ -1,6 +1,6 @@
 ## 🏃 모각런
 
-- [🏠 Home](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki)
+- [🏠 보금자리](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki)
 - [😎 왜안돼로이더(Whyranoider)](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 
 ## 🤙 컨벤션
