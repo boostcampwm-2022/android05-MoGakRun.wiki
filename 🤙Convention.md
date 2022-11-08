@@ -40,7 +40,7 @@ Chore | 🔧 | :wrench: | 위 사항들을 제외한 모든 경우 | In all case
 - `!!` 사용 ❌
 - Ktlint 플러그인 포맷팅
 
-## Naming Convention
+# Naming Convention
 <img src="https://user-images.githubusercontent.com/39687846/200492825-544d1459-ea07-492b-82d3-f6dc0007db91.png" width="80%">
 
 
@@ -51,7 +51,7 @@ Chore | 🔧 | :wrench: | 위 사항들을 제외한 모든 경우 | In all case
 - feature/기능 이름: 작은 기능 하나를 개발하는 branch
 - refactor/화면(기능): 기능 개발 이후 리팩토링을 수행하는 branch
 
-## Android Convention
+# Android Convention
 
 > 💡 커밋 전 **Code Formatting!!** (`Ctrl + Alt + L`)<br>
 **Warning** 모두 해결하기<br>
