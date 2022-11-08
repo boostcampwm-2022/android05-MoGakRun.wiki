@@ -3,6 +3,12 @@
 - [🏠 보금자리](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki)
 - [😎 왜안돼로이더(Whyranoider)](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 
+## [🌱 그라운드룰](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki/%F0%9F%8C%B1-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
+
+- [🚋 출퇴근](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki/%F0%9F%8C%B1-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0#-%EC%B6%9C%ED%87%B4%EA%B7%BC)
+- [🚫 금지행동](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki/%F0%9F%8C%B1-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0#-%EA%B8%88%EC%A7%80%ED%96%89%EB%8F%99)
+- [🤙 약속](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki/%F0%9F%8C%B1-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0#-%EC%95%BD%EC%86%8D)
+
 ## [🤙 컨벤션](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki/%F0%9F%A4%99Convention)
 
 - [커밋 컨벤션](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki/%F0%9F%A4%99Convention#commit-convention)  
@@ -14,9 +20,3 @@
 ## 🤓 스크럼
 
 - [🍀 1주차 데일리 스크럼](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki/%F0%9F%8D%80-1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-## [🌱 그라운드룰](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki/%F0%9F%8C%B1-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
-
-- [🚋 출퇴근](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki/%F0%9F%8C%B1-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0#-%EC%B6%9C%ED%87%B4%EA%B7%BC)
-- [🚫 금지행동](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki/%F0%9F%8C%B1-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0#-%EA%B8%88%EC%A7%80%ED%96%89%EB%8F%99)
-- [🤙 약속](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki/%F0%9F%8C%B1-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0#-%EC%95%BD%EC%86%8D)
