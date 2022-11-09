@@ -25,4 +25,4 @@
 
 ## [🧾 기능명세서](https://www.notion.so/Feature-List-dbbfc0d28da843f2a94b13d4ac982d2f)
 
-## [📊 워크플로우]
+## [📊 워크플로우](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki/%F0%9F%93%8A-%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0)
