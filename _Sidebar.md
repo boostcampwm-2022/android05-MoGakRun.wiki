@@ -20,3 +20,9 @@
 ## 🤓 스크럼
 
 - [🍀 1주차 데일리 스크럼](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki/%F0%9F%8D%80-1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+## [🕸 와이어프레임](https://www.figma.com/file/xUb6hQ4hBaeTJGpyU9ApXA/MoGakRun_WireFrame?node-id=0%3A1)
+
+## [🧾 기능명세서](https://www.notion.so/Feature-List-dbbfc0d28da843f2a94b13d4ac982d2f)
+
+## [📊 워크플로우]
