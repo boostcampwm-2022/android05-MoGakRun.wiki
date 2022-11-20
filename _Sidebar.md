@@ -17,8 +17,8 @@
 - [브랜치 전략](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki/%F0%9F%A4%99Convention#branch-strategy)  
 - [안드로이드 컨벤션](https://github.com/boostcampwm-2022/android05-MoGakRun/wiki/%F0%9F%A4%99Convention#android-convention)  
 
-## 🗝 당신의 삽질 시간을 단축시켜줄 비법서
-- [승민의 로그인 정복기](https://festive-recorder-88c.notion.site/Firebase-Auth-2704217d106d431d9f3d88d5e0dd757d)
+## 🗝 비법서
+- [승민의 로그인 정복기](https://www.notion.so/Firebase-Auth-2704217d106d431d9f3d88d5e0dd757d)
 
 ## 🤓 스크럼
 
