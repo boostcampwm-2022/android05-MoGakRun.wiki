@@ -19,6 +19,7 @@
 
 ## 🗝 비법서
 - [승민의 로그인 정복기](https://www.notion.so/Firebase-Auth-2704217d106d431d9f3d88d5e0dd757d)
+- [승민의 DataStore + Hilt + MVVM 삽질](https://www.notion.so/DataStore-6c5971f13e2d43ef9fe00a5b20f28e78)
 
 ## 🤓 스크럼
 
