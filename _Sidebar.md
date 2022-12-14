@@ -20,6 +20,7 @@
 ## 🗝 비법서
 - [승민의 로그인 정복기](https://www.notion.so/Firebase-Auth-2704217d106d431d9f3d88d5e0dd757d)
 - [승민의 DataStore + Hilt + MVVM 삽질](https://www.notion.so/DataStore-6c5971f13e2d43ef9fe00a5b20f28e78)
+- [현수의 컴포즈로 TopSnackbar 만들기](https://www.notion.so/f7d50fa5a27c465d825347386c5fb4fb)
 - [현수의 Firebase SDK를 suspend하게 reactive하게 바꿔보자..!!](https://www.notion.so/Firebase-SDK-suspend-reative-7a202cc6d3f343e58d9122b5cb0a4492)
 - [현수의 이슈 모음!!](https://www.notion.so/a99b5fd643a8441192959936fe1f2f53)
 
