@@ -23,6 +23,7 @@
 - [현수의 컴포즈로 TopSnackbar 만들기](https://www.notion.so/f7d50fa5a27c465d825347386c5fb4fb)
 - [현수의 Firebase SDK를 suspend하게 reactive하게 바꿔보자..!!](https://www.notion.so/Firebase-SDK-suspend-reative-7a202cc6d3f343e58d9122b5cb0a4492)
 - [현수의 이슈 모음!!](https://www.notion.so/a99b5fd643a8441192959936fe1f2f53)
+- [용한의 콜백 지우기 운동](https://yonghanju.github.io/competition/2022/11/17/Callback-to-Flow.html)
 
 ## 🤓 스크럼
 
